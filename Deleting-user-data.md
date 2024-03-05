@@ -1,0 +1,1 @@
+In order to request full deletion of your data, please reach out to info@somnus.io specifying the data to be deleted.
